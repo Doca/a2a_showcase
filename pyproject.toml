@@ -1,0 +1,11 @@
+[project]
+name = "a2a-showcase"
+version = "0.1.0"
+description = "A2A Protocol Showcase: Haircut Appointment Booking in Berlin"
+requires-python = ">=3.11"
+dependencies = [
+    "a2a-sdk",
+    "uvicorn>=0.34.0",
+    "httpx>=0.28.0",
+    "rich>=13.0",
+]
